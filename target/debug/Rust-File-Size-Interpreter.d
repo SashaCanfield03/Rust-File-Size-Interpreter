@@ -1,0 +1,1 @@
+/home/jet_mouse/Desktop/Programming/rust/coursera\ course/project3/Rust-File-Size-Interpreter/target/debug/Rust-File-Size-Interpreter: /home/jet_mouse/Desktop/Programming/rust/coursera\ course/project3/Rust-File-Size-Interpreter/src/main.rs
